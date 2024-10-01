@@ -1,5 +1,8 @@
 ### Mobiele carrousel
 
+<img width="548" alt="Screenshot 2024-10-01 at 19 28 41" src="https://github.com/user-attachments/assets/ff0ffa2a-0c42-4911-ba24-6ac0a7a403d4">
+
+
 Vandaag heb ik aan mijn nieuwe taak gewerkt. Zoë heeft een component gemaakt genaamd WebinarCard. Hier haalt ze de benodigde data op uit Directus en stijlt ze die op de juiste manier. Mijn taak is om van deze kaartjes op de homepagina een carrousel te maken. 
 Dit was best simpel. Ik heb om het component een carrousel class gemaakt en binnen de #each loop heb ik een kaart class gemaakt.
 
