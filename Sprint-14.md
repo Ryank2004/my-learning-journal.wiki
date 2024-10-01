@@ -25,6 +25,8 @@ Dit was best simpel. Ik heb om het component een carrousel class gemaakt en binn
 
 Vervolgens heb ik styling toegepast om het een slider te maken.
 Met ```flex: 0 0 calc``` heb ik gezegd dat het kaartje 100% moet zijn - 20% procent, zodat het volgende kaartje al zichtbaar is. Dat maakt het duidelijk dat je kan swipen voor de gebruiker. Zoë had een ```max-width``` op de kaartjes gezet dus op een geven moment werd de kaart class groter dan het component. Dit zorgt voor veel lege ruimte tussen de kaartjes, daarom staat er vanaf 500px ```flex: 0 0 auto```
+
+```CSS
 <style>
   .carrousel {
     display: flex;
@@ -54,3 +56,4 @@ Met ```flex: 0 0 calc``` heb ik gezegd dat het kaartje 100% moet zijn - 20% proc
     }
   }
 </style>
+```
