@@ -110,6 +110,10 @@ Vervolgens moesten we in ons groepje Wireframes schetsen van ons project en hetz
 
 Vervolgens hebben we een Data model gemaakt. Dit is hoe we de Directus omgeving gaan inrichten. Hier moet goed over nagedacht worden. Waar hoort wat bij en wat zijn de relaties?
 
+### Sitemap
+
+![image](https://github.com/user-attachments/assets/2e188390-e30f-45e9-bfec-b60e98b7658b)
+
 ## 27/09📅
 
 ### Eerste mentor dag
