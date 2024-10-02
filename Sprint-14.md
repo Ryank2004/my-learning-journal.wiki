@@ -271,3 +271,22 @@ Met ```flex: 0 0 calc``` heb ik gezegd dat het kaartje 100% moet zijn - 20% proc
   }
 </style>
 ```
+
+## 02/10📅
+
+### Design Critique workshop
+
+We hebben opdracht gekregen om in een groep van 6 mensen die niet in hetzelfde project te zitten. We moeten ons design verantwoorden aan de groep en die moeten tip's en top's geven. We moeten naar het design kijken met 3 principes in gedachten.
+
+1. Good design makes a product understandable
+2. Good design is thorough down to the last detail
+3. Good design is as little design as possible
+
+Dit zijn de issues waarbij ik aan deel heb genomen:
+
+Zaineb: https://github.com/Patrickkhr/lose-your-head-the-client-case/issues/38
+Yujing: https://github.com/yujing-student/lose-your-head-the-client-case/issues/3
+Akiko: https://github.com/Akikosophia/tumi-mundo/issues/2
+Koen: https://github.com/fdnd-agency/deloitte/issues/41
+
+Dit is mijn ontvangen issue: https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/36
