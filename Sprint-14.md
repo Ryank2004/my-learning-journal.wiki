@@ -1,3 +1,7 @@
+# Week 2
+
+## 30/09📅
+
 ### Mobiele carrousel
 
 <img width="548" alt="Screenshot 2024-10-01 at 19 28 41" src="https://github.com/user-attachments/assets/ff0ffa2a-0c42-4911-ba24-6ac0a7a403d4">
