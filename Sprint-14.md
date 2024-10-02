@@ -284,9 +284,9 @@ We hebben opdracht gekregen om in een groep van 6 mensen die niet in hetzelfde p
 
 Dit zijn de issues waarbij ik aan deel heb genomen:
 
-Zaineb: https://github.com/Patrickkhr/lose-your-head-the-client-case/issues/38
-Yujing: https://github.com/yujing-student/lose-your-head-the-client-case/issues/3
-Akiko: https://github.com/Akikosophia/tumi-mundo/issues/2
-Koen: https://github.com/fdnd-agency/deloitte/issues/41
+Zaineb: https://github.com/Patrickkhr/lose-your-head-the-client-case/issues/38 <br>
+Yujing: https://github.com/yujing-student/lose-your-head-the-client-case/issues/3 <br>
+Akiko: https://github.com/Akikosophia/tumi-mundo/issues/2 <br>
+Koen: https://github.com/fdnd-agency/deloitte/issues/41 <br>
 
 Dit is mijn ontvangen issue: https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/36
