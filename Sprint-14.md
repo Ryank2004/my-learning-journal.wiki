@@ -290,3 +290,18 @@ Akiko: https://github.com/Akikosophia/tumi-mundo/issues/2 <br>
 Koen: https://github.com/fdnd-agency/deloitte/issues/41 <br>
 
 Dit is mijn ontvangen issue: https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/36
+
+## 04/10📅
+
+### Code & Design review
+
+Vandaag hebben we feedback ontvangen van andere groepen en Justus. Ik had nog een paar laatste aanpassingen gepushed, want mijn carrousel was nog niet helemaal af. Ik moest nog een header in een bepaald font erbij zetten, margin's op de main plaatsen en een button maken.
+Zie hier de laatste [commit](https://github.com/Ryank2004/Oncollaboration-Sprint-14/commit/235a6a6687e30d2d59d35317a115b5a9fca81d07) voor dat ik ging mergen. 
+
+Mergen was nog al een opgave, omdat er al veel nieuwe dingen naar de main waren gepushed. IK heb toen goed gekeken naar de pull-request en alle benodigde aanpassingen gedaan, toen is het uiteindelijk goed gegaan. Na de merge zag ik de contouring kaartjes die gemaakt waren door Damian. Hierop heb ik de classes van mijn carrousel hergebruikt. Nu hebben we 2 soorten carrousels. 
+
+Hier zijn de reviews van de peers en Justus:
+
+https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/55 <br>
+https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/56 <br>
+https://github.com/Ryank2004/Oncollaboration-Sprint-14/issues/57 <br>
