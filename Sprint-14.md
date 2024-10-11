@@ -43,7 +43,7 @@ Ik ben er achter gekomen dat je met ```+layout.svelte```  dingen kan maken die o
 
 ![IMG_2405](https://github.com/user-attachments/assets/54b4b235-3ac4-4fb5-b211-09a0326a379b)
 
-###Navbar mobiel met active state
+### Navbar mobiel met active state
 
 Ik heb dit design overgenomen uit het Figma design. Er is een breakpoint op 600px waarbij alles wat groter word. Vanaf 1000px komt er een ander design.
 
