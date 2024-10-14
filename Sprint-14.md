@@ -26,7 +26,10 @@ Hier vind je onze briefing met alle benodigde informatie voor het project: [Brie
 Ik heb de leertaak geforked en alle teamgenoten uitgenodigd, daarna heb ik Node.js en Sveltekit geïnstalleerd op de main branch.
 We hebben afgesproken om vanuit hier op eigen branches te gaan werken. Om overzicht te krijgen binnen het team werken we met een [projectboard](https://github.com/users/Ryank2004/projects/5/views/1). 
 
-Ook hebben we nog een [teamcanvas](https://miro.com/app/board/uXjVKjpQFeY=/) ingevuld om te achterhalen wat onze sterker/zwakke punten zijn, wat onze eigen doelen zijn en team doelen zijn. 
+Ook hebben we nog een teamcanvas ingevuld om te achterhalen wat onze sterker/zwakke punten zijn, wat onze eigen doele
+<img width="960" alt="Screenshot 2024-10-14 at 12 37 01" src="https://github.com/user-attachments/assets/028b19bd-e3d9-46d6-85a1-4cb1e7e15651">
+n zijn en team doelen zijn. 
+
 
 ## 24/09📅
 
