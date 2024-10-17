@@ -97,3 +97,32 @@ In vergelijking met Sveltekit maakt Next.js geen gebruik van een lib map. Je moe
 Ik wacht nog even met componenten, eerst ga ik alle pagina's maken van de website. Dat zijn tot nu toe home, webinars, contourings en profile. Dit werkt hetzelfde als Sveltekit. Je maakt een map aan met daarin een page.js en module.css. Het enige verschil hier is dat je een apart CSS bestand is en niet allemaal samen in een bestand zoals bij sveltekit. Er staat module.css, zodat React snapt dat het geen globale CSS is en dat het alleen kan worden gebruikt op de componenten waar het word ingeladen.
 
 Het layout.js bestand werkt hetzelfde als in Sveltekit. Hier kan je dingen plaatsen die je altijd op de pagina wilt hebben staan, zoals een header en Footer.
+
+**Layout pagina**
+```JSX
+import "./globals.css";
+import Navigation from "./components/Navigation/Navigation";
+
+export const metadata = {
+  title: "OnCollabarion",
+  description: "Een platform voor radiotherapeuten",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+        <Navigation />
+        <main>{children}</main>
+      </body>
+    </html>
+  );
+}
+```
+
+De metadata is de informatie die je normaal in de head van je HTML hebt staan.
+Ook importeer je hier de globale CSS styling, zodat die overal word toegepast.
+
+De functie Rootlayout is een speciaal component die de globale layout van mijn applicatie definieert.
+` { children } ` is alle content van de pagina die moet worden gerenderd.
+
