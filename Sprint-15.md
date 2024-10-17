@@ -52,3 +52,48 @@ Next.js is volledig gebaseerd op React en ondersteunt dezelfde componentgebaseer
 - **Layouts**: De nieuwe versie introduceert een flexibeler systeem voor layouts, waardoor je makkelijk herbruikbare layouts kunt definiëren voor verschillende pagina's.
 
 Next.js maakt het dus eenvoudiger om React-applicaties te bouwen met geoptimaliseerde rendering, betere routing, en geïntegreerde API-functionaliteiten.
+
+
+## 15/10📅
+
+### Het opzetten van een Next.js project
+
+1. **Open de terminal** in VSCode:
+   - Zorg dat je in de root van je project staat in de terminal.
+
+2. **Gebruik `npx` om Next.js te installeren**:
+   - Gebruik het volgende commando om Next.js te installeren zonder een nieuwe map aan te maken:
+     ```bash
+     npx create-next-app@latest .
+     ```
+   - Het `.` achter het commando betekent dat Next.js in de huidige map wordt geïnstalleerd.
+
+3. **Pas de scripts aan in `package.json`**:
+   - Nadat het installatieproces voltooid is, zal Next.js automatisch scripts toevoegen aan je `package.json`. Deze zouden er zo uit moeten zien:
+
+     ```json
+     "scripts": {
+       "dev": "next dev",
+       "build": "next build",
+       "start": "next start",
+       "lint": "next lint"
+     }
+     ```
+
+4. **Start de development server**:
+   - Start de development server met het volgende commando:
+     ```bash
+     npm run dev
+     ```
+   - Je kunt nu de app bekijken op `http://localhost:3000`.
+
+5. **Controleer de werking**:
+   - Ga naar je browser en open `http://localhost:3000`. Als alles goed is gegaan, zie je de standaard welkomstpagina van Next.js.
+
+### Het opzetten van mijn filetree
+
+In vergelijking met Sveltekit maakt Next.js geen gebruik van een lib map. Je moet zelf een component map maken in de app. In deze map maak je vervolgens een nieuwe map voor het component met daarin de naamvancomponent.js + module.css files.
+
+Ik wacht nog even met componenten, eerst ga ik alle pagina's maken van de website. Dat zijn tot nu toe home, webinars, contourings en profile. Dit werkt hetzelfde als Sveltekit. Je maakt een map aan met daarin een page.js en module.css. Het enige verschil hier is dat je een apart CSS bestand is en niet allemaal samen in een bestand zoals bij sveltekit. Er staat module.css, zodat React snapt dat het geen globale CSS is en dat het alleen kan worden gebruikt op de componenten waar het word ingeladen.
+
+Het layout.js bestand werkt hetzelfde als in Sveltekit. Hier kan je dingen plaatsen die je altijd op de pagina wilt hebben staan, zoals een header en Footer.
