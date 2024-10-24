@@ -197,4 +197,106 @@ export default function Navigation() {
 }
 ```
 
+## 20/10📅
+
+### Het ophalen van data met Next.js
+
+Om de gegevens voor de webinars op te halen, maak ik gebruik van een functie genaamd fetchData. Deze functie werkt asynchroon, wat betekent dat ik de data ophaal zonder dat de rest van de applicatie moet wachten totdat alles is binnengekomen. Ik maak twee API-aanvragen tegelijk en wacht op beide met behulp van Promise.all. Zodra de data binnen is, zet ik het om naar een bruikbaar formaat met .json() en retourneer ik het in een object.
+
+Binnen de Home functie gebruik ik de opgehaalde data om de nieuwste webinars weer te geven. Met behulp van de map() methode loop ik door de array van webinars en geef ik elk webinar dynamisch weer. Hierbij gebruik ik de key om ervoor te zorgen dat elk element uniek is, zodat React efficiënter weet welk item het moet updaten. Ik pas ook mijn CSS-modules toe om ervoor te zorgen dat elk onderdeel de juiste styling heeft. Zo wordt alles netjes weergegeven op de pagina.
+
+
+```javascript
+
+import styles from "./page.module.css";
+import WebinarOverview from './components/Webinar-overview/webinarOverview';
+
+const baseURL = 'https://fdnd-agency.directus.app/items/';
+
+async function fetchData() {
+  const webinarUrl = `${baseURL}avl_webinars?fields=*.*.*&sort[]=-date`;
+  const contouringUrl = `${baseURL}avl_contourings?fields=*.*.*`;
+
+  const [webinarsRes, contouringsRes] = await Promise.all([
+    fetch(webinarUrl),
+    fetch(contouringUrl),
+  ]);
+
+  const webinars = await webinarsRes.json();
+  const contourings = await contouringsRes.json();
+
+  return { webinars: webinars.data, contourings: contourings.data };
+}
+
+export default async function Home() {
+  const { webinars, contourings } = await fetchData();
+
+  // Zorg ervoor dat je de eerste 4 webinars pakt nadat ze zijn opgehaald
+  const newestWebinars = webinars.slice(0, 4);
+
+  return (
+    <main className={ styles.main }>
+      <h1 className={styles.h1}>Home</h1>
+      <section>
+        <h2 className={styles.h2}>Webinars</h2>
+        <div className={styles.carrousel}>
+          {newestWebinars.map((webinar, index) => (
+            <div className={styles.kaart} key={index}>
+              <WebinarOverview {...webinar} />
+            </div>
+          ))}
+        </div>
+        <a className={styles.a} href="/webinars">SEE ALL WEBINARS</a>
+      </section>
+    </main>
+  );
+}
+
+```
+
+In het WebinarOverview component werk ik met een client-side component, wat betekent dat de code op de client wordt uitgevoerd. Ik gebruik CSS-modules om de styling lokaal te houden en conflicten met andere componenten te voorkomen. Het component ontvangt data via props, zoals de titel, thumbnail, duur, sprekers, en categorieën van elk webinar. Deze data wordt vanaf de homepagina doorgegeven via de spread operator (...webinar), waardoor elke eigenschap van het webinar-object als losse props naar het component gaat.
+
+```javascript
+
+'use client';  // Dit maakt het een client-side component
+
+import styles from "./webinarOverview.module.css";
+
+const WebinarOverview = ({ slug = "", thumbnail = "", duration = "", title = "", speakers = [], categories = [] }) => {
+  return (
+    <article className={styles.webinarCard}>
+      <a className={styles.a} href={`/webinars/${slug}`}>
+        <div className={styles.containerImage}>
+          <img
+            className={styles.img}
+            src={`https://fdnd-agency.directus.app/assets/${thumbnail.id}`}
+            alt="thumbnail"
+          />
+          <p className={styles.duration}>{duration}</p>
+        </div>
+        <h3 className={styles.h3}>{title}</h3>
+        <p className={styles.speakers}>
+          {speakers.map((speaker, index) => (
+            <span key={index}>{speaker.avl_speakers_id.fullname}</span>
+          ))}
+        </p>
+        <div className={styles.categories}>
+          {categories.map((category, index) => (
+            <p className={styles.category} key={index}>
+              {category.avl_categories_id.name}
+            </p>
+          ))}
+        </div>
+      </a>
+    </article>
+  );
+};
+
+export default WebinarOverview;
+
+
+```
+
+
+
 
