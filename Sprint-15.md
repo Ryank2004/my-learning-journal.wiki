@@ -296,6 +296,19 @@ export default WebinarOverview;
 
 
 ```
+## 23/10📅
+
+### Testen
+
+Ik heb een lighthouse test uitgevoerd waarbij de performer best laag was. Hier op desktop kreeg ik een 79 en op mobiel was het 61. Dit komt voornamelijk door de lange laadtijd van de images.
+
+<img width="1012" alt="Screenshot 2024-10-25 a t 12 54 17" src="https://github.com/user-attachments/assets/b2687972-f993-4657-9a6d-b256f6bacd66">
+
+Ik ben er achter gekomen dat Next.js een ingebouwd Image component heeft. Dit zorgt voor de optimalisatie van de images. Dit bevat lazy loading, automatische compressie, en het genereren van verschillende afbeeldingsformaten voor responsieve weergave op verschillende schermgroottes. Zie hier het resultaat als ik dat toepas:
+
+![Screenshot 2024-10-25 at 13 01 11](https://github.com/user-attachments/assets/d50922c1-dfb0-4898-aa1b-fe5a8369129b)
+
+## 25/10📅
 
 ### Presentatie Next.js
 
