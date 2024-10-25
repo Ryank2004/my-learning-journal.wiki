@@ -319,6 +319,9 @@ Doordat Next.js bovenop React is gebouwd, biedt het toegang tot het uitgebreide 
 4. Flexibiliteit in rendering:
 Met de komst van Server Components en Client Components in de nieuwste versie biedt Next.js ontwikkelaars veel controle over de rendering, waardoor ze kunnen kiezen wanneer een component op de server of client wordt gerenderd. Dit is vooral nuttig voor het optimaliseren van performance en het beheren van client-side interacties.
 
+5. Image optimalisatie:
+Next.js biedt een ingebouwde ```<Image />``` component die afbeeldingen automatisch optimaliseert voor de beste prestaties. Dit omvat lazy loading, automatische compressie, en het genereren van verschillende afbeeldingsformaten voor responsieve weergave op verschillende schermgroottes.
+
 **Minpunten:**
 
 1. Complexiteit in Server/Client Components:
