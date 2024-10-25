@@ -299,6 +299,10 @@ export default WebinarOverview;
 
 ### Presentatie Next.js
 
+**Standpunt**
+
+Ik gebruik Next.js voor een klein project en ben nieuw met framework.
+
 **Pluspunten:**
 
 1. Sterk ecosysteem en brede community:
