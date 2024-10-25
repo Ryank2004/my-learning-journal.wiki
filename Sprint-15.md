@@ -297,6 +297,39 @@ export default WebinarOverview;
 
 ```
 
+### Presentatie Next.js
+
+**Pluspunten:**
+
+1. Sterk ecosysteem en brede community:
+Next.js is een van de meest populaire frameworks binnen het JavaScript-ecosysteem, met een grote community en uitgebreide bibliotheken. Dit zorgt voor veel beschikbare tools, tutorials, en integraties, wat het makkelijker maakt om oplossingen te vinden en snel te ontwikkelen.
+
+2. Server-Side Rendering (SSR) en Static Site Generation (SSG):
+Next.js biedt krachtige mogelijkheden voor Server-Side Rendering en Static Site Generation. Dit verbetert de prestaties en SEO van de applicaties, omdat pagina's kunnen worden gegenereerd op de server of als statische bestanden. Ook biedt Next.js ondersteuning voor Incremental Static Regeneration (ISG), wat betekent dat je statische pagina's kunt vernieuwen zonder een volledige herbouw.
+
+3. API Routes:
+Next.js heeft ingebouwde ondersteuning voor API-routes, waardoor je server-side functionaliteit (zoals API-endpoints) in dezelfde codebase kunt beheren zonder een aparte backend. Dit maakt het een volwaardig full-stack framework.
+React als basis:
+Doordat Next.js bovenop React is gebouwd, biedt het toegang tot het uitgebreide ecosysteem en de tools van React, zoals de React DevTools en de Context API. Voor ontwikkelaars die al bekend zijn met React is de leercurve van Next.js relatief laag.
+
+4. Flexibiliteit in rendering:
+Met de komst van Server Components en Client Components in de nieuwste versie biedt Next.js ontwikkelaars veel controle over de rendering, waardoor ze kunnen kiezen wanneer een component op de server of client wordt gerenderd. Dit is vooral nuttig voor het optimaliseren van performance en het beheren van client-side interacties.
+
+**Minpunten:**
+
+1. Complexiteit in Server/Client Components:
+De scheiding tussen Server Components en Client Components kan verwarrend zijn voor beginners, omdat je moet weten wanneer en waar je data moet ophalen en hoe het verschilt tussen client-side en server-side rendering.
+
+2. Zwaarder framework:
+Next.js heeft relatief meer overhead vanwege zijn vele ingebouwde functionaliteiten. Voor kleinere projecten kan het daarom wat overkill zijn en voelt het soms wat "zwaar" in vergelijking met lichtergewicht frameworks zoals SvelteKit.
+
+3. Steilere leercurve voor volledige optimalisatie:
+Hoewel Next.js gemakkelijk te starten is, kan het lastiger zijn om de volledige kracht en flexibiliteit van het framework te benutten zonder diepgaande kennis van React en server-rendering.
+
+4. Geen CSS-in-JS standaard:
+Next.js biedt geen standaard CSS-in-JS oplossing, wat betekent dat ontwikkelaars een CSS-oplossing zoals styled-components of Emotion zelf moeten integreren als ze dat willen gebruiken. Hoewel dit flexibiliteit biedt, kan het voor nieuwere gebruikers verwarrend zijn.
+
+
 
 
 
