@@ -16,7 +16,7 @@ Na het presenteren van mijn werk stel ik altijd wat vragen. Dit waren ze:
 **Q:** Wat vind je van de nieuwe huisstijl, met name de blauwe kleur?<br>
 **A:** Erg mooi en het ziet er professioneel uit. Het lettertype ziet er ook beter uit.
 
-**Q:** Zou je willen dat hier door de volgende groep nog een keer naar gekeken wordt of is dit een resultaat waar je bij wilt blijven.<br>
+**Q:** Je zegt dus dat het er mooi en professioneel uit ziet. Zou je willen dat hier door de volgende groep nog een keer naar gekeken wordt of is dit een resultaat waar je bij wilt blijven.<br>
 **A:** Dit is waar ik wel bij wil blijven.
 
 **Q:** Wat vind je van de nieuwe indeling van de featured webinar?<br>
