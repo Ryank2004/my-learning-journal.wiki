@@ -17,7 +17,7 @@ Na het presenteren van mijn werk stel ik altijd wat vragen. Dit waren ze:
 **A:** Erg mooi en het ziet er professioneel uit. Het lettertype ziet er ook beter uit.
 
 **Q:** Je zegt dus dat het er mooi en professioneel uit ziet. Zou je willen dat hier door de volgende groep nog een keer naar gekeken wordt of is dit een resultaat waar je bij wilt blijven.<br>
-**A:** Dit is waar ik wel bij wil blijven.
+**A:** Ik vind dit een mooie huisstijl, maar het zou geen kwaad kunnen om er een andere groep naar te laten kijken.
 
 **Q:** Wat vind je van de nieuwe indeling van de featured webinar?<br>
 **A:** Het ziet er een meer uit als een geheel en alsof het afgewerkt is.
